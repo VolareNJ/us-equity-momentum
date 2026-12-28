@@ -1,0 +1,2 @@
+# Only needed for start.py --download
+yfinance==1.9.0
